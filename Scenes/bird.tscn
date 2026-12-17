@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://gwdim833v0ur"]
+
+[ext_resource type="Script" uid="uid://c0gx55pf0armq" path="res://Scenes/bird.gd" id="1_i8bdw"]
+[ext_resource type="Texture2D" uid="uid://c6hjc6kxbm0xf" path="res://image-Photoroom (2).png" id="2_mcegt"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_b6fju"]
+radius = 12.165525
+
+[node name="Bird" type="CharacterBody2D" unique_id=905151233]
+script = ExtResource("1_i8bdw")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=593854195]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_mcegt")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=896403490]
+position = Vector2(1, 11)
+shape = SubResource("CircleShape2D_b6fju")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=487896246]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640

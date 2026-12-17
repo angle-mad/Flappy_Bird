@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://dj2gofxbhir8k"]
+
+[ext_resource type="Script" uid="uid://cjppfc8nggr3v" path="res://Scenes/menu.gd" id="1_cayip"]
+[ext_resource type="Texture2D" uid="uid://bieqybthn548a" path="res://cane_icicle.png" id="1_xhh6f"]
+[ext_resource type="Texture2D" uid="uid://c6hjc6kxbm0xf" path="res://image-Photoroom (2).png" id="2_cayip"]
+
+[node name="Control" type="Control" unique_id=2009203901]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cayip")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=899325720]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1299129983]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.8335569, 0, 0.22577128, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1444524221]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -60.5
+offset_top = -37.5
+offset_right = 60.5
+offset_bottom = 37.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=921239222]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "Flappy Pigeon "
+
+[node name="Button" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=953250106]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Start Game
+"
+
+[node name="CaneIcicle" type="Sprite2D" parent="CanvasLayer" unique_id=1903288736]
+position = Vector2(1012, 341)
+rotation = -0.22289468
+scale = Vector2(1.8017683, 1.8017683)
+texture = ExtResource("1_xhh6f")
+
+[node name="CaneIcicle2" type="Sprite2D" parent="CanvasLayer" unique_id=1868135391]
+position = Vector2(80.00012, 329.00006)
+rotation = -0.22289468
+scale = Vector2(1.8017683, 1.8017683)
+texture = ExtResource("1_xhh6f")
+
+[node name="ImagePhotoroom(2)" type="Sprite2D" parent="CanvasLayer" unique_id=896921435]
+position = Vector2(636, 564)
+rotation = -0.4120719
+texture = ExtResource("2_cayip")
+
+[connection signal="button_down" from="CanvasLayer/VBoxContainer/Button" to="." method="_on_button_button_down"]
